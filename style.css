@@ -36,3 +36,12 @@ footer { padding: 2rem 0; text-align: center; color: #9aa0a6; font-size: .8rem; 
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
 input:user-invalid { border-color: #ff6b8b; }
 .avatar { display: block; width: 96px; height: 96px; border-radius: 50%; margin-bottom: 1.5rem; filter: brightness(.8); opacity: .85; }
+nav { top: .75rem; width: fit-content; max-width: 100%; margin: .75rem auto 0; padding: .4rem; flex-wrap: nowrap; gap: .15rem; background: #171a1fd9; border: 1px solid #ffffff1a; border-radius: 999px; box-shadow: 0 8px 24px #0006; }
+nav a { padding: .35rem .85rem; border-radius: 999px; white-space: nowrap; text-align: center; transition: color .2s, background .2s; }
+nav a:hover, nav a:focus-visible, nav a.active { background: #00ffe01a; }
+@media (max-width: 600px) {
+  body { padding: 0 16px; }
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; border-radius: 24px; }
+  nav a { padding: .35rem .25rem; font-size: .85rem; }
+  header { padding: 3rem 0; }
+}
