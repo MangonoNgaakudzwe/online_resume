@@ -6,6 +6,13 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Resume of Mangono Ngaakudzwe, frontend developer and designer." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mangonongaakudzwe.github.io/online_resume/" />
+  <meta property="og:title" content="Mangono Ngaakudzwe | Resume" />
+  <meta property="og:description" content="Frontend Developer | Designer | Creative Thinker" />
+  <meta property="og:image" content="https://mangonongaakudzwe.github.io/online_resume/preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <title>Mangono Ngaakudzwe | Resume</title>
   <link rel="stylesheet" href="style.css" />
   <script src="script.js" defer></script>
@@ -70,6 +77,7 @@
     <section id="projects">
       <h2>Projects</h2>
       <h3>This portfolio site</h3>
+      <p><a href="https://github.com/MangonoNgaakudzwe/online_resume" target="_blank" rel="noopener noreferrer">View the code →</a></p>
       <h3>A personal blog <span class="meta">(coming soon)</span></h3>
     </section>
 
@@ -79,13 +87,15 @@
         <input type="hidden" name="_subject" value="New Message from Resume Site" />
         <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <input type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="80" required />
-        <input type="email" name="_replyto" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="120" required />
+        <input type="email" name="_replyto" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="120" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" title="Enter a full email address, like name@example.com" required />
         <textarea name="message" placeholder="Your message" aria-label="Your message" rows="5" maxlength="2000" required></textarea>
         <button type="submit">Send message</button>
       </form>
     </section>
 
-    <footer>© 2026 Mangono Ngaakudzwe. All rights reserved.</footer>
+    <footer>
+      <p><a href="https://github.com/MangonoNgaakudzwe" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      © 2026 Mangono Ngaakudzwe. All rights reserved.</footer>
   </main>
 </body>
 </html>
