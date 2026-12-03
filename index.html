@@ -2,112 +2,90 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; form-action https://formspree.io; base-uri 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Resume</title>
+  <meta name="description" content="Resume of Mangono Ngaakudzwe, frontend developer and designer." />
+  <title>Mangono Ngaakudzwe | Resume</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="container">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
     <header>
-      <h1>MANGONO NGAAKUDZWE</h1>
+      <h1>Mangono <span>Ngaakudzwe</span></h1>
       <p>Frontend Developer | Designer | Creative Thinker</p>
-      <p class="mission"><i>|The mission is to innovate, disrupt and occasionally meet deadlines ^_^|</i></p>
+      <p class="mission">The mission is to innovate, disrupt and occasionally meet deadlines ^_^</p>
     </header>
 
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
     <section id="about">
-      <h2>About Me</h2>
+      <h2>About</h2>
       <p>I’m a passionate web developer with a knack for clean design and interactive experiences.</p>
-      <br>
       <p>I aspire to work with and learn from the best and experienced programmers so as to be able to keep up with the changes of the world of technology.</p>
     </section>
 
     <section id="education">
       <h2>Education</h2>
-      <br>
-      <ul>
-        <li><strong>B.Tech in Computer Science</strong> 
-            <br> – Quest Group of Institutions (India) ,<b> 2024 – present</b></li>
-      
-            <br>
-        <li><strong>High School</strong>
-            <br> – ADVANCED LEVEL EDUCATION @ DEWURE HIGH SCHOOL (Zimbabwe) , <b>Graduated 2023</b>
-        <br> – ORDINARY LEVEL EDUCATION @ MASVINGO CHRISTIAN HIGH SCHOOL (Zimbabwe) , <b>Graduated 2021</b></li>
-       
-            <br>
-       <li><strong>Certificates</strong>
-            <br> - WEB DEVELOPMENT USING HTML,PHP,CSS,JS @ DUBNET PRIVATE BUSINESS COLLEGE, <b>Graduated 2024</b>
-        <br> - Grade : <b>DISTINCTION</b></li>
-
-      </ul>
+      <h3>B.Tech in Computer Science</h3>
+      <p class="meta">Quest Group of Institutions, India · 2024 – present</p>
+      <h3>Certificate: Web Development (HTML, PHP, CSS, JS)</h3>
+      <p class="meta">Dubnet Private Business College · 2024 · Distinction</p>
+      <h3>Advanced Level</h3>
+      <p class="meta">Dewure High School, Zimbabwe · 2023</p>
+      <h3>Ordinary Level</h3>
+      <p class="meta">Masvingo Christian High School, Zimbabwe · 2021</p>
     </section>
 
     <section id="skills">
-      <h2>Technical Skills</h2>
-      <ul class="technical_skills">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Git & GitHub</li>
-        <li>Responsive Design</li>
-        <li>Python (Intermediate)</li>
-        <li>SQL based DBs</li>
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git &amp; GitHub</li><li>Responsive Design</li><li>Python (Intermediate)</li><li>SQL based DBs</li>
       </ul>
-<br>
-      <h2>Soft Skills</h2>
-      <ul class="soft_skills">
-        <li>Research Proficiency</li>
-        <li>Presentation Competency</li>
-        <li>Creativity</li>
-        <li>Openness to Criticism</li>
-        <li>Time Management</li>
+      <h3>Soft skills</h3>
+      <ul class="tags">
+        <li>Research Proficiency</li><li>Presentation Competency</li><li>Creativity</li><li>Openness to Criticism</li><li>Time Management</li>
       </ul>
     </section>
 
-   
     <section id="experience">
       <h2>Experience</h2>
-      <p>⚡ Laboratory Intern <b>(29/11/2023 – 29/02/2024)</b></p>
-      <div class="intern_details">
-        <p>DEWURE HIGH SCHOOL (Zimbabwe)</p>
-        <ul>
-          <li>Operation and attendance of school solar system</li>
-          <li>Assisted in setting up experiments and maintenance of lab equipment</li>
-          <li>Assisted Ordinary level students with their programming challenges</li>
-        </ul>
-      </div>
+      <h3>Laboratory Intern</h3>
+      <p class="meta">Dewure High School, Zimbabwe · 29/11/2023 – 29/02/2024</p>
+      <ul>
+        <li>Operation and attendance of school solar system</li>
+        <li>Assisted in setting up experiments and maintenance of lab equipment</li>
+        <li>Assisted Ordinary level students with their programming challenges</li>
+      </ul>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
-      <p>⚡ This Portfolio Site 😉<br />⚡ A Personal Blog (tbd)</p>
+      <h3>This portfolio site</h3>
+      <h3>A personal blog <span class="meta">(coming soon)</span></h3>
     </section>
 
     <section id="contact">
-      <h2>Contact Me</h2>
+      <h2>Contact</h2>
       <form action="https://formspree.io/f/mjkoyvjv" method="POST">
         <input type="hidden" name="_subject" value="New Message from Resume Site" />
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="email" name="_replyto" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Your Message" required></textarea>
-        <button type="submit">Send Message</button>
+        <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="80" required />
+        <input type="email" name="_replyto" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="120" required />
+        <textarea name="message" placeholder="Your message" aria-label="Your message" rows="5" maxlength="2000" required></textarea>
+        <button type="submit">Send message</button>
       </form>
     </section>
 
-    <footer>
-      <p>© 2026 MANGONO NGAAKUDZWE (ALL RIGHTS RESERVED)</p>
-    </footer>
-  </div>
-  <script src="script.js"></script>
+    <footer>© 2026 Mangono Ngaakudzwe. All rights reserved.</footer>
+  </main>
 </body>
 </html>
