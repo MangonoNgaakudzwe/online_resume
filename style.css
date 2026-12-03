@@ -27,8 +27,9 @@ header {
 
 nav ul {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 20px;
+  gap: 10px 20px;
   list-style: none;
   background: #000;
   border-radius: 10px;
@@ -118,4 +119,24 @@ footer {
   border-radius: 10px;
   font-size: 0.9rem;
   color: #aaa;
+}
+
+.mission {
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+#education ul,
+.intern_details ul {
+  padding-left: 1.25rem;
+}
+
+.intern_details {
+  margin-left: 7%;
+}
+
+.technical_skills li,
+.soft_skills li {
+  margin-bottom: 8px;
 }
