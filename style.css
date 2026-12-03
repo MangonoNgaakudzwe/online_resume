@@ -34,3 +34,5 @@ footer { padding: 2rem 0; text-align: center; color: #9aa0a6; font-size: .8rem; 
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .6s; }
 .reveal.show { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+input:user-invalid { border-color: #ff6b8b; }
+.avatar { display: block; width: 96px; height: 96px; border-radius: 50%; margin-bottom: 1.5rem; filter: brightness(.8); opacity: .85; }
